@@ -92,4 +92,12 @@ blockquote {
   color: var(--White);
   padding: 1.2rem;
   border-radius: 8px;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  transition: 0.3s ease;
+}
+
+.link:hover {
+  background-color: var(--Green);
+  color: var(--Grey-900);
 }
