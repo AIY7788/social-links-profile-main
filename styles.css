@@ -43,19 +43,19 @@ blockquote {
   color: var(--Grey-600);
   font-size: var(--Font-Size-md);
   font-weight: var(--Font-Weight-base);
-  margin-bottom: 2rem;
+  margin-bottom: 2.5rem;
 }
 
 .container {
-  width: min(340px, 86vw);
+  width: min(380px, 86vw);
   background-color: var(--Grey-800);
-  padding: 2rem;
+  padding: max(2rem, 2.5vw);
   text-align: center;
   border-radius: 12px;
 }
 
 .profile {
-  margin-bottom: 2rem;
+  margin-bottom: 3rem;
 }
 
 .profile img {
